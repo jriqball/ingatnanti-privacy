@@ -1,0 +1,7 @@
+# Ignore everything in the repository by default
+/*
+
+# Whitelist public showcase and store policy files
+!README.md
+!PRIVACY_POLICY.md
+!.gitignore
